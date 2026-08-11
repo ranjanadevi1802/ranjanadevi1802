@@ -45,9 +45,9 @@
 
 | Project | Key Technologies | Highlights / Description |
 | :--- | :--- | :--- |
+| **💳 Credit Card Fraud Detection** | Python,Power BI, Scikit-learn | **End-to-end fraud detection & business analytics platform.** Classifies fraudulent transactions on a highly imbalanced dataset (284k+ transactions) and visualizes key risk metrics through interactive Power BI dashboards. |
 | **🌾 AgroChain** | Blockchain, Smart Contracts | **Blockchain-powered agricultural traceability platform.** Tracks produce from farm to consumer, ensuring supply chain transparency, fair farmer pricing, and tamper-proof record keeping. |
 | **🔍 Support Ticket Search System** | Flask, TF-IDF, NLP, Cosine Similarity | **Intelligent search engine for support knowledge bases.** Allows natural language issue descriptions; leverages TF-IDF vectorization and inverted indices to rank candidate tickets with high explainability. |
-| **💳 Credit Card Fraud Detection** | Python, Machine Learning, Power BI, Scikit-learn | **End-to-end fraud detection & business analytics platform.** Classifies fraudulent transactions on a highly imbalanced dataset (284k+ transactions) and visualizes key risk metrics through interactive Power BI dashboards. |
 
 ---
 
